@@ -1,0 +1,8 @@
+prefix=/root/catkin_ws/devel
+
+Name: planar_arm_control
+Description: Description of planar_arm_control
+Version: 0.1.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: rospy std_msgs sensor_msgs trajectory_msgs geometry_msgs visualization_msgs control_msgs gazebo_ros controller_manager

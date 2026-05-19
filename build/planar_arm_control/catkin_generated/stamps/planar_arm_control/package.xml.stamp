@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>planar_arm_control</name>
+  <version>0.1.0</version>
+  <description>Planar 2-DoF polygon drawing with adaptive operational-space control.</description>
+
+  <maintainer email="anas.hussain@example.com">Anas Hussain</maintainer>
+  <author email="sameer@example.com">Sameer</author>
+  <author email="abdurahman@example.com">Abdurahman</author>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>rospy</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>trajectory_msgs</build_depend>
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>visualization_msgs</build_depend>
+  <build_depend>control_msgs</build_depend>
+  <build_depend>gazebo_ros</build_depend>
+  <build_depend>joint_state_controller</build_depend>
+  <build_depend>effort_controllers</build_depend>
+  <build_depend>controller_manager</build_depend>
+
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>joint_state_controller</exec_depend>
+  <exec_depend>effort_controllers</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+
+  <export>
+  </export>
+</package>
